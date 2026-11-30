@@ -59,17 +59,8 @@ export function startFixtureModel() {
       const previousTool = last?.role === "tool"
         ? messages.at(-2)?.tool_calls?.at(-1)?.function?.name
         : undefined;
-      const verificationNudge = /OUTCOME VERIFICATION REQUIRED|NO VERIFICATION EVIDENCE/.test(userText);
       if (previousTool === "write_file") {
-        finish("Wrote the approval file.");
-        return;
-      }
-      if (previousTool === "read_file") {
-        finish(`${MARKERS.permissionDone}: the approval file was written and read back.`);
-        return;
-      }
-      if (verificationNudge && last?.role === "user") {
-        toolCall("read_file", { path: APPROVED_FILE });
+        finish(`${MARKERS.permissionDone}: the approval file was written.`);
         return;
       }
       if (userText.includes(MARKERS.permission) && last?.role === "user") {

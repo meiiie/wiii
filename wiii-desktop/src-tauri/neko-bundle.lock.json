@@ -1,32 +1,32 @@
 {
-  "version": "1.9.5",
-  "commit": "e8a6ae0e2d6fd862d9fa0735212306d28fd76fdb",
+  "version": "1.9.6",
+  "commit": "8e84c31b9cb7b4943787228d3bd69d03ff1a6149",
   "repository": "https://github.com/meiiie/neko-core",
   "artifacts": {
     "windows-x64": {
       "asset": "neko-windows-x64.exe",
-      "size": 94309888,
-      "sha256": "946bc61057892190cb1e2994b2cdc0d6e753a1344c9a58b9c7c9a85c96967d95"
+      "size": 94316544,
+      "sha256": "1265cf79bdb1ac91a3d625b698ad25b66cbe3b33b442bbf41c533e954f564155"
     },
     "linux-x64": {
       "asset": "neko-linux-x64",
-      "size": 88290504,
-      "sha256": "060d4b9aed7a0d9e4dbd1f0ecfac64007daaee6d4fcfa583dd5ac31a059517b0"
+      "size": 88298696,
+      "sha256": "9fcbfea0458cf11f85001e767c5992bf1556480906c4b47ce430ce731294085d"
     },
     "linux-arm64": {
       "asset": "neko-linux-arm64",
       "size": 88197112,
-      "sha256": "515fbf18621725bba7b1ccdcea00a4fc92f0b526419d0d62f44e3e156ba09d64"
+      "sha256": "e8fe50bd56a85eddb93c74ba948e2103fef2c253fdc991339a37e63df5bab7ae"
     },
     "macos-x64": {
       "asset": "neko-macos-x64",
       "size": 76455328,
-      "sha256": "38167c1f1fb7f1aa44569238841c5fb455c34f3a026ce1b7824697a714ea865c"
+      "sha256": "460afc50656f46daf694eb1fc181ffabbf904bd745ad219fce99f774e61d4b2d"
     },
     "macos-arm64": {
       "asset": "neko-macos-arm64",
       "size": 69706226,
-      "sha256": "49033c3eb0c441d0d1a9a1e9a350e2cc76bda877b1f5c9c3a7a993ea3a59ca61"
+      "sha256": "bbeab4e6268371db9c816df0f9532e8d3e171835d4cefe088d463f348cbdbf55"
     }
   }
 }
